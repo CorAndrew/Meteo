@@ -112,7 +112,7 @@
             // 
             // txtIgrometro
             // 
-            txtIgrometro.Location = new Point(163, 349);
+            txtIgrometro.Location = new Point(163, 322);
             txtIgrometro.Name = "txtIgrometro";
             txtIgrometro.Size = new Size(212, 23);
             txtIgrometro.TabIndex = 9;
@@ -120,15 +120,15 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(32, 357);
+            label5.Location = new Point(32, 330);
             label5.Name = "label5";
             label5.Size = new Size(97, 15);
             label5.TabIndex = 8;
-            label5.Text = "Igrometro (in  %(";
+            label5.Text = "Igrometro (in  %)";
             // 
             // txtAnemometro
             // 
-            txtAnemometro.Location = new Point(163, 408);
+            txtAnemometro.Location = new Point(163, 372);
             txtAnemometro.Name = "txtAnemometro";
             txtAnemometro.Size = new Size(212, 23);
             txtAnemometro.TabIndex = 11;
@@ -136,7 +136,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(32, 416);
+            label6.Location = new Point(32, 380);
             label6.Name = "label6";
             label6.Size = new Size(131, 15);
             label6.TabIndex = 10;

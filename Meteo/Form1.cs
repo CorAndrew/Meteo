@@ -29,7 +29,11 @@ namespace Meteo
             x8 = int.TryParse(txtIgrometro.Text, out igro);
             x9 = int.TryParse(txtAnemometro.Text, out ane);
 
-            meteo = new StazioneMeteo(id, pio, bar, t0, t6, t12, t18, igro, ane);
+            if (x1 == true && x2 == true && x3 == true && x4 == true && x5 == true && x6 == true && x7 == true && x8 == true && x9 == true)
+            {
+                meteo = new StazioneMeteo(id, pio, bar, t0, t6, t12, t18, igro, ane);
+            }
+            else MessageBox.Show("Errore nella creazione della stazione");
         }
 
         private void btnPluviometro_Click(object sender, EventArgs e)
